@@ -1,0 +1,27 @@
+{
+  "name": "Kavach AI Antivirus",
+  "short_name": "Kavach AI",
+  "description": "Offline-first bilingual (English/Hindi) AI antivirus scanner, phishing URL checker, APK permissions analyzer, quarantine vault, and security advisor.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1210",
+  "theme_color": "#0e1915",
+  "lang": "en",
+  "categories": ["security", "utilities"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

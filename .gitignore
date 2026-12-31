@@ -1,0 +1,11 @@
+# Build artifacts & temporary files
+android/build/
+*.idsig
+*.log
+.DS_Store
+Thumbs.db
+
+# Never commit private signing keys
+*.jks
+*.keystore
+signing.properties

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Kavach AI Antivirus</title>
+  <meta name="description" content="Privacy policy for Kavach AI Antivirus. 100% offline processing with zero data collection." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <style>
+    :root {
+      --bg: #0b1210;
+      --surface: #121c19;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #ecf3f0;
+      --muted: #9cb0a8;
+      --accent: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 18px 60px;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    h1 { font-size: 1.5rem; margin: 0; letter-spacing: -0.02em; }
+    h2 { font-size: 1.08rem; margin: 24px 0 8px; color: var(--accent); }
+    p, li { color: #d1ddd8; font-size: 0.95rem; }
+    ul { padding-left: 20px; }
+    .meta { color: var(--muted); font-size: 0.85rem; margin: 4px 0 0; }
+    a.back {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 7px 14px;
+      border-radius: 10px;
+    }
+    .hi {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <h1>Privacy Policy — Kavach AI Antivirus</h1>
+        <p class="meta">Effective Date: December 31, 2026 • Package: in.kavach.ai.antivirus</p>
+      </div>
+      <a class="back" href="./index.html">← Back to App</a>
+    </header>
+
+    <h2>1. 100% Offline Processing</h2>
+    <p>Kavach AI Antivirus performs all file hashing (SHA-256), entropy analysis, APK structure inspection, URL/phishing checks, SMS scam analysis, and AI Security Advisor reasoning <strong>strictly locally on your device</strong>. No files, URLs, messages, hashes, or app lists are uploaded to any external server.</p>
+
+    <h2>2. Permissions Used (Android APK)</h2>
+    <ul>
+      <li><strong>No INTERNET permission:</strong> The Android app cannot transmit data over the internet.</li>
+      <li><strong>Package visibility (<code>LAUNCHER</code> query only):</strong> Used solely when you tap "Scan Installed Apps" to read the declared permissions of installed launcher apps on your device for local risk scoring.</li>
+      <li><strong>File Picker (SAF):</strong> Used only when you explicitly choose a file or APK to scan.</li>
+      <li><strong>Legacy Storage (Android 7–9 only):</strong> Used solely to save exported security reports to your Downloads folder. Android 10+ uses MediaStore without storage permission.</li>
+    </ul>
+
+    <h2>3. Local Data Storage</h2>
+    <p>Your scan history, quarantine records, blocklisted SHA-256 hashes, language choice, and theme preference are stored locally on your device in <code>localStorage</code>. You can clear all saved history and quarantine entries inside the app at any time, or uninstall the app to remove all data permanently.</p>
+
+    <h2>4. Honest Security Limitations</h2>
+    <p>This app provides static, heuristic, and permission-based security analysis. It does not replace real-time kernel antivirus protection or Google Play Protect, and quarantine inside the sandbox isolates threat records and SHA-256 hashes rather than deleting OS-protected files.</p>
+
+    <section class="hi" lang="hi">
+      <h2>गोपनीयता नीति (हिंदी सारांश)</h2>
+      <p><strong>कवच AI एंटीवायरस</strong> पूरी तरह से <strong>ऑफ़लाइन</strong> काम करता है। आपकी कोई भी फ़ाइल, URL, संदेश, SHA-256 हैश या इंस्टॉल किए गए ऐप्स की सूची किसी भी बाहरी सर्वर पर नहीं भेजी जाती।</p>
+      <ul>
+        <li>Android APK में <code>INTERNET</code> अनुमति नहीं है — कोई डेटा बाहर नहीं जा सकता।</li>
+        <li>स्कैन इतिहास और क्वारंटाइन रिकॉर्ड केवल आपके फ़ोन में ही सुरक्षित रहते हैं और आप उन्हें कभी भी हटा सकते हैं।</li>
+        <li>यह टूल स्थैतिक और ह्यूरिस्टिक सुरक्षा जांच करता है; वास्तविक समय सुरक्षा के लिए Google Play Protect भी चालू रखें।</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
